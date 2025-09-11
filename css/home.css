@@ -1,0 +1,26 @@
+body{
+    background-image: url(../image/desert.jpg);
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+    font-family: "Bebas Neue", sans-serif;
+}
+h1{
+    
+    font-size: 150px;
+}
+.row{
+    background: rgba(0, 0, 0, 0.5);
+    
+}
+.btn{
+
+background-color: #ac5c27;
+font-weight: bold;
+
+}
+.btn:hover{
+    border-color:#ac5c27 ;
+    color: #ac5c27;
+}

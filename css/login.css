@@ -1,0 +1,39 @@
+body{
+    background-image: url(../image/desert.jpg);
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+    font-family: "Bebas Neue", sans-serif;
+}
+.form-control:focus {
+    box-shadow: none;
+    border-color: #ac5c27;
+    
+}
+h1{
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 150px;
+}
+.row{
+    background: rgba(0, 0, 0, 0.4);
+}
+i{
+    color: #ac5c27;
+    font-size: 50px;
+}
+.btn{
+color: white;
+background-color: #ac5c27;
+font-weight: bold;
+
+}
+.btn:hover{
+    border-color:#ac5c27 ;
+    color: #ac5c27;
+}
+.link{
+    text-decoration: underline;
+    color: white;
+    cursor: pointer;
+}
